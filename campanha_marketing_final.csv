@@ -1,0 +1,4 @@
+id,name,account_limit,interests,news
+1,Danilo,5000,"['Investimentos', 'Educação']","Olá Danilo, temos novidades sobre Investimentos para você!"
+2,Maria,2000,"['Poupança', 'Seguros']","Olá Maria, temos novidades sobre Poupança para você!"
+3,João,10000,"['Criptomoedas', 'Viagens']","Olá João, temos novidades sobre Criptomoedas para você!"
